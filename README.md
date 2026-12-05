@@ -12,9 +12,18 @@
 | Platform | File | |
 |---|---|---|
 | Windows 10/11 (64-bit) | `AirDropX-windows-x64.zip` | Unzip anywhere, run `airdropx.exe` |
-| Android 7.0+ | `AirDropX-android.apk` | Allow "install unknown apps" for your browser or file manager |
+| Android, most phones (2017 and newer) | `AirDropX-android-arm64.apk` | Smallest download; pick this one first |
+| Android, older 32-bit phones | `AirDropX-android-armv7.apk` | |
+| Android, any phone | `AirDropX-android-universal.apk` | Larger; works everywhere |
 
-Checksums are in `SHA256SUMS.txt` on each release.
+Android 7.0 or newer. Allow "install unknown apps" for your browser or file manager.
+
+### "App not installed" / "package appears to be invalid"
+
+That message almost always means the download was cut off or damaged: the file can have the right size and
+still be broken. Delete it and download again, ideally on Wi-Fi with the screen on. You can check a download
+against `SHA256SUMS.txt` on the release page. If you installed a different build of AirDropX before, uninstall
+it first.
 
 ## What it does
 
